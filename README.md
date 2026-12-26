@@ -14,3 +14,12 @@ I am passionate about programming, artificial intelligence, cybersecurity and we
 - CSS
 - JavaScript
 - Git and GitHub
+
+## My Learning Goals
+
+- Master Git and GitHub.
+- Improve my problem-solving and programming skills.
+- Learn data structures and algorithms.
+- Explore artificial intelligence and cybersecurity.
+- Contribute to open-source projects.
+- Submit my first successful pull request.
