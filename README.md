@@ -1,4 +1,4 @@
-# Hi, I am Aryan Kumar
+# Hi, I am Aryan
 
 ## About Me
 
